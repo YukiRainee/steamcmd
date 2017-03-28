@@ -1,5 +1,5 @@
 FROM webhippie/ubuntu:precise
-MAINTAINER Thomas Boerger <thomas@webhippie.de>
+MAINTAINER YukiRainee <6981053+YukiRainee@users.noreply.github.com>
 
 ADD rootfs /
 CMD ["bash"]
