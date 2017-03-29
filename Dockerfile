@@ -1,4 +1,4 @@
-FROM webhippie/ubuntu:precise
+FROM rainee4563/ubuntu:16.04-i386
 MAINTAINER YukiRainee <6981053+YukiRainee@users.noreply.github.com>
 
 ADD rootfs /
