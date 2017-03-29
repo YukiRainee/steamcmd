@@ -42,6 +42,7 @@ Fork -> Patch -> Push -> Pull Request
 ## Authors
 
 * [Thomas Boerger](https://github.com/tboerger)
+* [YukiRainee](https://github.com/YukiRainee)
 
 
 ## License
